@@ -1,0 +1,6 @@
+tools/results_*
+tools/raw_*/
+__pycache__/
+*.pyc
+.env
+*key*.txt
